@@ -1,0 +1,69 @@
+{
+  "width": 1200,
+  "fps": 30,
+  "duration": 5,
+  "colors": 256,
+  "dither": "none",
+  "clip_to_base_alpha": true,
+  "max_size_mb": 2,
+  "reveals": [],
+  "layers": [
+    {
+      "id": "step1",
+      "enter": {
+        "start": 0.35,
+        "end": 1.19,
+        "from": [
+          0,
+          22
+        ]
+      },
+      "exit": {
+        "start": 4.28,
+        "end": 4.9,
+        "to": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "step2",
+      "enter": {
+        "start": 0.9,
+        "end": 1.74,
+        "from": [
+          0,
+          22
+        ]
+      },
+      "exit": {
+        "start": 4.16,
+        "end": 4.9,
+        "to": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "step3",
+      "enter": {
+        "start": 1.4500000000000002,
+        "end": 2.29,
+        "from": [
+          0,
+          22
+        ]
+      },
+      "exit": {
+        "start": 4.04,
+        "end": 4.9,
+        "to": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

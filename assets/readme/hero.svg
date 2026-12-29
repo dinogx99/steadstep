@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<title>Steadstep · A reading habit becomes a completed daily log and a check-in.</title>
+<rect x="0" y="0" width="1200" height="340" rx="0" fill="#F1FAF6"/>
+<g transform="translate(59 47)"><rect x="0" y="0" width="80" height="80" rx="18" fill="#0F766E"/><path d="M12 58H30V43H48V28H68M15 25L24 34L42 16" stroke="#F1FAF6" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><text x="165" y="110" text-anchor="start" fill="#0F2935" font-family="Arial, sans-serif" font-size="75" font-weight="600">Steadstep</text><path d="M96 205H1097" stroke="#325F59" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="96" cy="205" r="32" fill="#C0E9D7"/><text x="81" y="213" text-anchor="start" fill="#0F2935" font-family="Consolas, sans-serif" font-size="25" font-weight="600">01</text>
+<g id="step1"><text x="67" y="290" text-anchor="start" fill="#0F2935" font-family="Arial, sans-serif" font-size="32" font-weight="600">Read for 15 minutes</text></g>
+<circle cx="540" cy="205" r="32" fill="#C0E9D7"/><text x="525" y="213" text-anchor="start" fill="#0F2935" font-family="Consolas, sans-serif" font-size="25" font-weight="600">02</text>
+<g id="step2"><text x="511" y="290" text-anchor="start" fill="#0F766E" font-family="Arial, sans-serif" font-size="32" font-weight="600">Logged as done</text></g>
+<circle cx="940" cy="205" r="32" fill="#C0E9D7"/><text x="925" y="213" text-anchor="start" fill="#0F2935" font-family="Consolas, sans-serif" font-size="25" font-weight="600">03</text>
+<g id="step3"><text x="911" y="290" text-anchor="start" fill="#0F766E" font-family="Arial, sans-serif" font-size="32" font-weight="600">Run check-in</text></g>
+</svg>
