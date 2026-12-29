@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --steadstep-bg: #f6f8fb;
+  --steadstep-surface: #ffffff;
+  --steadstep-ink: #0f172a;
+  --steadstep-brand: #0d9488;
+  --steadstep-brand-strong: #0f766e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(13, 148, 136, 0.15), transparent 35%),
+    radial-gradient(circle at 90% 10%, rgba(14, 165, 233, 0.1), transparent 40%),
+    var(--steadstep-bg);
+  color: var(--steadstep-ink);
+  font-family: "Segoe UI", "Noto Sans Arabic", "Tahoma", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+select,
+button,
+textarea {
+  font: inherit;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
